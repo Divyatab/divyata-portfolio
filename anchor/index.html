@@ -127,6 +127,21 @@ nav .menu img{width:28px;height:28px;border-radius:50%;object-fit:cover}
 .top10 .card img{width:58%;height:100%;border-radius:4px;object-fit:cover;position:relative}
 .top10 .card:hover{transform:scale(1.05)}
 .fmt .card{aspect-ratio:auto;height:110px;display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue';font-size:30px;letter-spacing:.03em;text-align:center;padding:10px;background:linear-gradient(135deg,var(--c1),var(--c2));cursor:default}
+.poster{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:radial-gradient(ellipse at 30% 20%,#3a0a10,#141414 70%);padding:14px;text-align:center}
+.poster .lgp{background:#fff;border-radius:8px;padding:10px 14px;display:flex;align-items:center;justify-content:center;width:78%;height:46%}
+.poster .lgp img{max-width:100%;max-height:100%;object-fit:contain;width:auto;height:auto}
+.poster .wd{font-family:'Bebas Neue';font-size:clamp(28px,2.6vw,40px);line-height:.95;letter-spacing:.02em;color:#fff}
+.poster small{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#bbb}
+.poster.big .lgp{width:46%;height:38%}.poster.big .wd{font-size:clamp(48px,6vw,84px)}
+.top10 .card .tp{position:relative;width:58%;height:100%;border-radius:4px;overflow:hidden;flex:none}
+.top10 .card .tp .poster .lgp{width:86%;height:40%;padding:8px}
+.top10 .card .tp .poster .wd{font-size:clamp(22px,2vw,30px)}
+.top10 .card .tp .poster small{font-size:9px}
+.chain .mq{overflow:hidden;padding:8px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.chain .mt{display:flex;gap:10px;width:max-content;animation:chain 55s linear infinite}
+.chain .mq.rev .mt{animation-direction:reverse;animation-duration:62s}
+.chain .mq:hover .mt{animation-play-state:paused}
+@keyframes chain{to{transform:translateX(calc(-50% - 5px))}}
 .logo-c{flex:0 0 auto;width:clamp(170px,14vw,220px);aspect-ratio:16/9;border-radius:4px;background:#fff;display:flex;align-items:center;justify-content:center;padding:18px;scroll-snap-align:start;transition:transform .3s}
 .logo-c:hover{transform:scale(1.08)}
 .logo-c img{max-width:100%;max-height:100%;object-fit:contain}
@@ -216,6 +231,20 @@ footer .soc a:hover{text-decoration:underline}
 const PLAY='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l15 8-15 8z"/></svg>';
 const INFO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7.5v.5"/></svg>';
 const E={
+ 'b-salesforce':{t:'Salesforce',y:'Client',g:'Corporate event',d:'Brand',brand:'salesforce',desc:'Divyata has hosted events for Salesforce.',cast:'Salesforce',tags:'Corporate · Brand event'},
+ 'b-canon':{t:'Canon',y:'Client',g:'Corporate event',d:'Brand',brand:'canon',desc:'Divyata has hosted events for Canon.',cast:'Canon',tags:'Corporate · Brand event'},
+ 'b-reliance':{t:'Reliance MET City',y:'Client',g:'Corporate event',d:'Brand',brand:'metcity',dark:1,desc:'Divyata has hosted events for Reliance MET City.',cast:'Reliance MET City',tags:'Corporate · Brand event'},
+ 'b-vedanta':{t:'Vedanta Group',y:'Client',g:'Corporate event',d:'Brand',brand:'vedanta',desc:'Divyata has hosted events for Vedanta Group.',cast:'Vedanta Group',tags:'Corporate · Brand event'},
+ 'b-eazy':{t:'Eazy',y:'Client',g:'Corporate event',d:'Brand',brand:null,desc:'Divyata has hosted events for Eazy.',cast:'Eazy',tags:'Corporate · Brand event'},
+ 'b-amd':{t:'AMD',y:'Client',g:'Corporate event',d:'Brand',brand:'amd.svg',desc:'Divyata has hosted events for AMD.',cast:'AMD',tags:'Corporate · Brand event'},
+ 'b-polystack':{t:'Polystack',y:'Client',g:'Corporate event',d:'Brand',brand:'polystack',desc:'Divyata has hosted events for Polystack.',cast:'Polystack',tags:'Corporate · Brand event'},
+ 'b-micron':{t:'Micron',y:'Client',g:'Corporate event',d:'Brand',brand:'micron',desc:'Divyata has hosted events for Micron.',cast:'Micron',tags:'Corporate · Brand event'},
+ 'b-shree':{t:'Shree Cement',y:'Client',g:'Corporate event',d:'Brand',brand:'shree',desc:'Divyata has hosted events for Shree Cement.',cast:'Shree Cement',tags:'Corporate · Brand event'},
+ 'b-sirca':{t:'Sirca Paints',y:'Client',g:'Corporate event',d:'Brand',brand:'sirca',desc:'Divyata has hosted events for Sirca Paints.',cast:'Sirca Paints',tags:'Corporate · Brand event'},
+ 'b-adani':{t:'Adani · ACC · Ambuja',y:'Client',g:'Corporate event',d:'Brand',brand:'adani-acc-ambuja',desc:'Divyata has hosted events for Adani · ACC · Ambuja.',cast:'Adani · ACC · Ambuja',tags:'Corporate · Brand event'},
+ 'b-ramboll':{t:'Ramboll',y:'Client',g:'Corporate event',d:'Brand',brand:'ramboll',desc:'Divyata has hosted events for Ramboll.',cast:'Ramboll',tags:'Corporate · Brand event'},
+ 'b-knorrb':{t:'Knorr-Bremse',y:'Client',g:'Corporate event',d:'Brand',brand:'knorr',desc:'Divyata has hosted events for Knorr-Bremse.',cast:'Knorr-Bremse',tags:'Corporate · Brand event'},
+ 'b-beumerb':{t:'BEUMER Group',y:'Client',g:'Corporate event',d:'Brand',brand:'beumer',desc:'Divyata has hosted events for BEUMER Group.',cast:'BEUMER Group',tags:'Corporate · Brand event'},
  spree:{t:'SPREE 2026: Live on stage',y:'2026',g:'Conference',d:'3m 26s',th:'assets/spree-live.jpg',v:'assets/spree-live.mp4',desc:"Knorr-Bremse India's flagship SPREE, with a hall of about 400 people. Divyata held the stage between leadership addresses and segments and kept the room with the brand.",cast:'Knorr-Bremse India',tags:'Corporate · Conference · Live'},
  spreebts:{t:'SPREE 2026: Backstage',y:'2026',g:'Behind the scenes',d:'Reel',th:'assets/spree-reel.jpg',v:'assets/spree-reel.mp4',vert:1,desc:'Run-throughs, cue sheets and the minutes before the lights go up at SPREE 2026.',cast:'Knorr-Bremse India',tags:'Backstage · Reel'},
  beumer:{t:'Family Day: Ekatvam',y:'2026',g:'Family day',d:'Reel',th:'assets/beumer-reel.jpg',v:'assets/beumer-reel.mp4',vert:1,desc:"BEUMER India's Family Day, built around togetherness. Employees and their families shared the evening, and Divyata kept every age group engaged.",cast:'BEUMER Group India',tags:'Celebration · Family day · Live'},
@@ -238,18 +267,18 @@ function fancy(c1,c2,path){return 'data:image/svg+xml,'+encodeURIComponent(`<svg
 const P=[
  {id:'corp',name:'Corporate',sub:'Conferences · Launches',av:fancy('#5b8cff','#0b1f6b','<rect x="9" y="1.5" width="6" height="9" rx="3"/><path d="M6.5 8a5.5 5.5 0 0 0 11 0"/><path d="M12 13.5v2"/><path d="M5 16h14l-1.5 6.5h-11z"/><path d="M8.5 19h7"/>'),hero:'spree',hv:'assets/hero.mp4',
   tag:'A boardroom on stage. Conferences, launches, conclaves, annual meets, IPO listings and award ceremonies.',
-  rows:[['Top 10 corporate shows','top',['spree','bse','gt','jims','elan']],['Live on stage',null,['spree','spreebts','bse']],['Formats','fmt',['Conferences','Launches','Conclaves','Annual meets','IPO listings','Award ceremonies']]]},
+  rows:[['Top 10 corporate','top',['spree','beumer','b-salesforce','b-canon','b-reliance','b-vedanta','b-amd','b-polystack','b-micron','b-shree']],['Corporate highlights',null,['bse','gt','jims','elan']],['Live on stage',null,['spree','spreebts','bse']],['Formats','fmt',['Conferences','Launches','Conclaves','Annual meets','IPO listings','Award ceremonies']]]},
  {id:'cele',name:'Celebrations',sub:'R&R · Galas · Family days',av:fancy('#ff7eb3','#6b0f3a','<path d="M5.8 11.3 2 22l10.7-3.8"/><path d="M4 3h.01M22 8h.01M15 2h.01M22 20h.01"/><path d="m22 2-2.2.7a2.9 2.9 0 0 0-1.9 3.3c.1.6-.4 1-1 1h-.4c-.9 0-1.7.6-1.9 1.5L14 10"/><path d="m22 13-.8-.3a2 2 0 0 0-2.6 1.3l-.2.5"/><path d="M11 2l.3.8a2 2 0 0 1-1.3 2.6l-.5.2"/><path d="M10 14 7.5 9.5 14.5 16.5Z"/>'),hero:'beumer',bg:'assets/gala.jpg',
   tag:'Nights people remember. R&R, gala nights, family days, team building and festive meets.',
-  rows:[['Trending celebrations','top',['beumer','holi','gala','ballroom','gt']],['Reels','tall',['beumer','spreebts','concert']],['Formats','fmt',['R&R','Gala nights','Family days','Team building','Festive meets','Award nights']]]},
+  rows:[['Top 10 events','top',['concert','beumer','spree','holi','b-sirca','b-eazy','b-adani','b-reliance','b-salesforce','b-canon']],['Trending celebrations',null,['gala','ballroom','gt','holi']],['Reels','tall',['beumer','spreebts','concert']],['Formats','fmt',['R&R','Gala nights','Family days','Team building','Festive meets','Award nights']]]},
  {id:'media',name:'Media',sub:'Shows · Press · Bytes',av:fancy('#ffc24d','#7a3d00','<rect x="2" y="7" width="14" height="11" rx="2.2"/><path d="m16 11 5.5-3v9L16 14"/><circle cx="9" cy="12.5" r="2.8"/><path d="M5 4.5h4"/><circle cx="13" cy="4.5" r=".6"/>'),hero:'bse',
   tag:'On the record. Media shows, press conferences, interviews and bytes, on cue for the camera.',
   rows:[['Media picks','top',['bse','interview','spree','crowd']],['On camera',null,['bse','spreebts','interview']],['Formats','fmt',['Media shows','Press conferences','Interviews','Bytes']]]},
  {id:'live',name:'Live & Destination',sub:'Concerts · International',av:fancy('#3fe0b2','#05463a','<circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19"/><path d="M12 2.5a14.5 14.5 0 0 1 0 19 14.5 14.5 0 0 1 0-19z"/><path d="M17.5 4.5l1-2.5 1 2.5 2.5 1-2.5 1-1 2.5-1-2.5-2.5-1z" fill="#fff" stroke="none"/>'),hero:'stadium',
   tag:'From open-air crowds to a Bali sunset: live shows across India and abroad.',
-  rows:[['Top live shows','top',['stadium','concert','bali','duet','ballroom']],['Reels','tall',['concert','bali','beumer','spreebts']],['Formats','fmt',['Concerts','Destination shows','Open-air','Carnivals','International']]]}
+  rows:[['Top 10 events','top',['concert','beumer','spree','holi','b-sirca','b-eazy','b-adani','b-reliance','b-salesforce','b-canon']],['Top live shows',null,['stadium','bali','duet','ballroom']],['Reels','tall',['concert','bali','beumer','spreebts']],['Formats','fmt',['Concerts','Destination shows','Open-air','Carnivals','International']]]}
 ];
-const LOGOS=[['knorr','Knorr-Bremse'],['beumer','BEUMER Group'],['salesforce','Salesforce'],['amd.svg','AMD'],['micron','Micron'],['canon','Canon'],['vedanta','Vedanta'],['bse','BSE'],['flipkart','Flipkart'],['axis','Axis Bank'],['adani-acc-ambuja','Adani · ACC · Ambuja'],['maruti','Maruti Suzuki'],['carrier','Carrier'],['bata','Bata',1],['borosil','Borosil',1],['sirca','Sirca'],['sharechat','ShareChat'],['moj','Moj'],['vault','Vault by Virat Kohli'],['wildstone','Wild Stone'],['elan','Elan Group'],['souledout','Souled Out',1],['@Ramboll'],['@Policybazaar'],['@Grant Thornton'],['@Vinod Cookware'],['@Poldstack'],['@Hash Studios'],['@JIMS']];
+const LOGOS=[['knorr','Knorr-Bremse'],['beumer','BEUMER Group'],['salesforce','Salesforce'],['amd.svg','AMD'],['micron','Micron'],['canon','Canon'],['vedanta','Vedanta Group'],['shree','Shree Cement'],['metcity','Reliance MET City','dark'],['@Eazy'],['polystack','Polystack'],['bse','BSE'],['flipkart','Flipkart'],['axis','Axis Bank'],['adani-acc-ambuja','Adani · ACC · Ambuja'],['maruti','Maruti Suzuki'],['ramboll','Ramboll'],['grantthornton','Grant Thornton'],['carrier','Carrier'],['bata','Bata',1],['borosil','Borosil',1],['sirca','Sirca Paints'],['sharechat','ShareChat'],['moj','Moj'],['vault','Vault by Virat Kohli'],['wildstone','Wild Stone'],['elan','Elan Group'],['souledout','Souled Out',1],['policybazaar','Policybazaar'],['vinod','Vinod Cookware'],['@Hash Studios'],['jims','JIMS']];
 const COL=[['#b20710','#3a0003'],['#1f3b73','#0a1430'],['#5b2a86','#1d0b30'],['#0d6e5a','#042b23'],['#8a5a00','#2e1d00'],['#7a1449','#2a0518']];
 const VIDS=Object.keys(E).filter(k=>E[k].v);
 let cur=null;
@@ -286,16 +315,20 @@ function render(){const p=cur,h=E[p.hero];
  if(cw.length)html+=`<div class="row"><h3>Continue watching</h3><div class="track">${cw.map(id=>card(id,false,pr[id])).join('')}</div></div>`;
  p.rows.forEach(([title,kind,items],ri)=>{
   if(kind==='fmt'){html+=`<div class="row fmt"><h3>${title}</h3><div class="track">${items.map((f,k)=>`<div class="card" style="--c1:${COL[k%6][0]};--c2:${COL[k%6][1]}">${f}</div>`).join('')}</div></div>`;return}
-  if(kind==='top'){html+=`<div class="row top10"><h3>${title}</h3><div class="track">${items.map((id,k)=>`<div class="card" onclick="openM('${id}')"><span class="big">${k+1}</span><img src="${E[id].th}" alt="${E[id].t}"></div>`).join('')}</div></div>`;
+  if(kind==='top'){html+=`<div class="row top10"><h3>${title}</h3><div class="track">${items.map((id,k)=>`<div class="card" onclick="openM('${id}')"><span class="big">${k+1}</span>${E[id].th?`<img src="${E[id].th}" alt="${E[id].t}">`:`<div class="tp">${poster(E[id])}</div>`}</div>`).join('')}</div></div>`;
    if(!html.includes('class="strip"'))html+=`<div class="strip"><div><b>1000<em>+</em></b><span>Shows completed</span></div><div><b>7<em>+</em></b><span>Years on stage</span></div><div><b>IN <em>·</em> UK</b><span>India &amp; London</span></div><div><b>30<em>+</em></b><span>Brands that trusted the mic</span></div></div>`;return}
   html+=row(title,items,kind==='tall');});
- const used=new Set(p.rows.flatMap(r=>r[2]));const others=Object.keys(E).filter(k=>!used.has(k));
+ const used=new Set(p.rows.flatMap(r=>r[2]));const others=Object.keys(E).filter(k=>!used.has(k)&&!k.startsWith('b-'));
  html+=row('Because you picked '+p.name,others.slice(0,8));
- html+=`<div class="row"><h3>Brought to you by</h3><div class="track">${LOGOS.map(x=>x[0][0]==='@'?`<div class="logo-c word">${x[0].slice(1)}</div>`:`<div class="logo-c${x[2]?' full':''}"><img src="assets/logos/${x[0].includes('.')?x[0]:x[0]+'.webp'}" alt="${x[1]}" loading="lazy"></div>`).join('')}</div></div>`;
+ const lt=x=>x[0][0]==='@'?`<div class="logo-c word">${x[0].slice(1)}</div>`:`<div class="logo-c${x[2]===1?' full':''}"${x[2]==='dark'?' style="background:#1d1d1d"':''}><img src="assets/logos/${x[0].includes('.')?x[0]:x[0]+'.webp'}" alt="${x[1]}"></div>`;
+ const half=Math.ceil(LOGOS.length/2),r1=LOGOS.slice(0,half).map(lt).join(''),r2=LOGOS.slice(half).map(lt).join('');
+ html+=`<div class="row chain"><h3>Brought to you by<small>${LOGOS.length}+ brands and counting</small></h3><div class="mq"><div class="mt">${r1}${r1}</div></div><div class="mq rev"><div class="mt">${r2}${r2}</div></div></div>`;
  html+=`<div class="row"><h3>Behind the mic</h3><div class="track"><div class="card" onclick="openHost()" style="width:clamp(260px,24vw,380px)"><img src="assets/gt.jpg" alt="Divyata Bhola on stage" style="object-position:center 22%"><div class="lab">Meet the host<small>An analyst by mind. A speaker by speech.</small></div></div></div></div>`;
  document.getElementById('rows').innerHTML=html;bindPreviews();}
+function poster(e,big){const inner=e.brand?`<span class="lgp"${e.dark?' style="background:#111"':''}><img src="assets/logos/${e.brand.includes('.')?e.brand:e.brand+'.webp'}" alt="${e.t}"></span>`:`<span class="wd">${e.t}</span>`;return `<div class="poster${big?' big':''}">${inner}<small>Hosted by Divyata</small></div>`}
+function thumb(e){return e.th?`<img src="${e.th}" alt="${e.t}" loading="lazy">`:poster(e)}
 function row(title,ids,tall,sub){return `<div class="row"><h3>${title}${sub?`<small>${sub}</small>`:''}</h3><div class="track">${ids.map(id=>card(id,tall)).join('')}</div></div>`}
-function card(id,tall,prog){const e=E[id],isV=e.v||e.yt||e.ig;return `<div class="card${tall?' tall':''}" data-id="${id}" onclick="openM('${id}')"><img src="${e.th}" alt="${e.t}" loading="lazy">${e.nw?'<span class="new">NEW</span>':''}<span class="nb">D</span><div class="lab">${e.t}<small>${e.g}</small></div>${isV?'<span class="pl">▶</span>':''}${prog?`<div class="prog"><i style="width:${Math.round(prog*100)}%"></i></div>`:''}</div>`}
+function card(id,tall,prog){const e=E[id],isV=e.v||e.yt||e.ig;return `<div class="card${tall?' tall':''}" data-id="${id}" onclick="openM('${id}')">${thumb(e)}${e.nw?'<span class="new">NEW</span>':''}<span class="nb">D</span><div class="lab">${e.t}<small>${e.g}</small></div>${isV?'<span class="pl">▶</span>':''}${prog?`<div class="prog"><i style="width:${Math.round(prog*100)}%"></i></div>`:''}</div>`}
 function bindPreviews(){if(matchMedia('(hover:none)').matches)return;
  document.querySelectorAll('.card[data-id]').forEach(c=>{const e=E[c.dataset.id];if(!e.v)return;let t,v;
   c.addEventListener('mouseenter',()=>{t=setTimeout(()=>{v=document.createElement('video');v.className='pv';v.muted=true;v.loop=true;v.playsInline=true;v.src=e.v;c.insertBefore(v,c.querySelector('.lab'));v.play().then(()=>v.classList.add('on')).catch(()=>{})},650)});
@@ -306,6 +339,7 @@ function openM(id,auto){const e=E[id];pauseAll();clearInterval(nextT);let m;
  if(e.v)m=`<div class="mmed vid"><div class="bg" style="background-image:url(${e.th})"></div><video id="mv" controls playsinline ${auto?'autoplay':''} poster="${e.th}" class="contain"><source src="${e.v}" type="video/mp4"></video><div class="nextup" id="nx"></div></div>`;
  else if(e.yt)m=`<div class="mmed vid"><iframe src="https://www.youtube.com/embed/${e.yt}?rel=0${auto?'&autoplay=1':''}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen title="${e.t}"></iframe></div>`;
  else if(e.ig)m=`<div class="mmed vid"><div class="bg" style="background-image:url(${e.th})"></div><iframe src="https://www.instagram.com/reel/${e.ig}/embed" style="left:50%;width:min(380px,100%);transform:translateX(-50%);background:#fff" scrolling="no" title="${e.t}"></iframe></div>`;
+ else if(!e.th)m=`<div class="mmed">${poster(e,1)}</div>`;
  else m=`<div class="mmed"><div class="bg" style="background-image:url(${e.th})"></div><img src="${e.th}" alt="${e.t}" style="object-fit:contain"></div>`;
  const watch=e.yt?`<a class="b1" href="https://youtu.be/${e.yt}" target="_blank" rel="noopener">${PLAY} Watch on YouTube</a>`:e.ig?`<a class="b1" href="https://www.instagram.com/reel/${e.ig}/" target="_blank" rel="noopener">${PLAY} Open on Instagram</a>`:'';
  const more=Object.keys(E).filter(k=>k!==id&&(E[k].v||E[k].yt||E[k].ig)).slice(0,6);
