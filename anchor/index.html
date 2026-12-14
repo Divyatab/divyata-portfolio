@@ -33,11 +33,11 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 
 #gate .name3d{position:absolute;inset:0;overflow:hidden;perspective:900px;perspective-origin:50% 30%;pointer-events:none;z-index:0}
 #gate .name3d .plane{position:absolute;left:-60%;right:-60%;top:38%;height:120%;transform:rotateX(62deg) rotateZ(-8deg);transform-style:preserve-3d;animation:sway3d 18s ease-in-out infinite alternate}
-#gate .name3d .ln{white-space:nowrap;font-family:'Bebas Neue',Impact,sans-serif;font-size:clamp(90px,11vw,170px);line-height:.95;color:transparent;-webkit-text-stroke:1.5px rgba(229,9,20,.55);letter-spacing:.04em}
+#gate .name3d .ln{white-space:nowrap;font-family:'Bebas Neue',Impact,sans-serif;font-size:clamp(90px,11vw,170px);line-height:.95;color:transparent;-webkit-text-stroke:1.5px rgba(229,9,20,.38);letter-spacing:.04em}
 #gate .name3d .ln span{display:inline-block;animation:slide3d 28s linear infinite}
 #gate .name3d .ln:nth-child(even) span{animation-direction:reverse;animation-duration:34s}
-#gate .name3d .ln:nth-child(3n) {-webkit-text-stroke-color:rgba(255,255,255,.22)}
-#gate .name3d .ln:nth-child(4) {color:rgba(229,9,20,.18);-webkit-text-stroke-color:transparent}
+#gate .name3d .ln:nth-child(3n) {-webkit-text-stroke-color:rgba(255,255,255,.14)}
+#gate .name3d .ln:nth-child(4) {color:rgba(229,9,20,.12);-webkit-text-stroke-color:transparent}
 #gate .name3d:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 55% 45% at 50% 45%,rgba(20,20,20,.92) 0%,rgba(20,20,20,.55) 55%,rgba(20,20,20,0) 100%),linear-gradient(180deg,var(--bg) 0%,rgba(20,20,20,0) 35%)}
 @keyframes slide3d{to{transform:translateX(-50%)}}
 @keyframes sway3d{to{transform:rotateX(58deg) rotateZ(6deg) translateY(-4%)}}
@@ -56,9 +56,9 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 .prof small{display:block;font-size:12px;color:#666;margin-top:3px}
 .prof:hover,.prof:focus-visible{color:#fff;outline:none}.prof:hover .av,.prof:focus-visible .av{transform:scale(1.08);box-shadow:0 0 0 3px #fff}
 .prof .new{display:inline-block;background:var(--red);color:#fff;font-size:10px;font-weight:700;padding:2px 6px;border-radius:3px;margin-left:6px;vertical-align:middle;letter-spacing:.05em;font-style:normal}
-#gate .host{margin-top:44px;border:1px solid #808080;color:#808080;padding:9px 24px;letter-spacing:.12em;font-size:14px;text-transform:uppercase;animation:rise .8s .5s both}
+#gate .host{margin-top:44px;border:1px solid #9a9a9a;color:#d0d0d0;background:rgba(20,20,20,.85);backdrop-filter:blur(4px);padding:9px 24px;letter-spacing:.12em;font-size:14px;text-transform:uppercase;animation:rise .8s .5s both}
 #gate .host:hover{color:#fff;border-color:#fff}
-#gate .stat{position:absolute;bottom:26px;left:0;right:0;text-align:center;color:#666;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+#gate .stat{position:absolute;bottom:26px;left:0;right:0;text-align:center;color:#9a9a9a;text-shadow:0 1px 8px #000;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
 nav{position:fixed;top:0;left:0;right:0;z-index:60;height:68px;display:flex;align-items:center;gap:36px;padding:0 4vw;background:linear-gradient(180deg,rgba(0,0,0,.75),transparent);transition:background .4s}
 nav.solid{background:var(--bg)}
 nav .mark{font-size:34px;cursor:pointer}
