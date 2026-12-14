@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Divyata Bhola · Not just any anchor</title>
+<meta name="description" content="Divyata Bhola: UK-returned corporate emcee and host. An analyst by mind, a speaker by speech. 1000+ shows across India and London.">
+<meta property="og:title" content="Divyata Bhola · Not just any anchor">
+<meta property="og:description" content="1000+ shows. 7+ years across India and London. Pick a genre and press play.">
+<meta property="og:image" content="assets/spree-live.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#e50914;--bg:#141414;--mut:#b3b3b3;--card:#181818}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip}
+body{background:var(--bg);color:#fff;font-family:Inter,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.mark{font-family:'Bebas Neue',Impact,sans-serif;color:var(--red);letter-spacing:.02em;line-height:1}
+#intro{position:fixed;inset:0;z-index:200;background:#000;display:none;align-items:center;justify-content:center;overflow:hidden}
+#intro.on{display:flex}
+#intro .mark{font-size:clamp(70px,14vw,200px);animation:tadum 1.9s cubic-bezier(.6,0,.3,1) forwards;position:relative}
+#intro .mark:after{content:"";position:absolute;left:-10%;right:-10%;top:50%;height:140%;transform:translateY(-50%);background:repeating-linear-gradient(90deg,transparent 0 6px,rgba(229,9,20,.35) 6px 9px);opacity:0;animation:streak 1.9s .7s forwards;filter:blur(1px)}
+@keyframes tadum{0%{transform:scale(.6);opacity:0;letter-spacing:.3em}25%{opacity:1;letter-spacing:.02em;transform:scale(1)}70%{transform:scale(1.05);opacity:1}100%{transform:scale(9);opacity:0}}
+@keyframes streak{40%{opacity:1}100%{opacity:0;transform:translateY(-50%) scaleX(3)}}
+#gate{position:fixed;inset:0;z-index:150;background:radial-gradient(ellipse at 50% 120%,#3a0508 0%,var(--bg) 55%);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:30px;transition:opacity .5s}
+#gate.hide{opacity:0;pointer-events:none}
+#gate .top{position:absolute;top:22px;left:4vw}
+#gate .top .mark{font-size:40px}
+#gate h1{font-size:clamp(30px,4.4vw,56px);font-weight:500;margin-bottom:8px;text-align:center;animation:rise .8s both}
+#gate p.s{color:var(--mut);margin-bottom:36px;text-align:center;font-size:clamp(14px,1.4vw,18px);animation:rise .8s .1s both}
+
+#gate .name3d{position:absolute;inset:0;overflow:hidden;perspective:900px;perspective-origin:50% 30%;pointer-events:none;z-index:0}
+#gate .name3d .plane{position:absolute;left:-60%;right:-60%;top:38%;height:120%;transform:rotateX(62deg) rotateZ(-8deg);transform-style:preserve-3d;animation:sway3d 18s ease-in-out infinite alternate}
+#gate .name3d .ln{white-space:nowrap;font-family:'Bebas Neue',Impact,sans-serif;font-size:clamp(90px,11vw,170px);line-height:.95;color:transparent;-webkit-text-stroke:1.5px rgba(229,9,20,.55);letter-spacing:.04em}
+#gate .name3d .ln span{display:inline-block;animation:slide3d 28s linear infinite}
+#gate .name3d .ln:nth-child(even) span{animation-direction:reverse;animation-duration:34s}
+#gate .name3d .ln:nth-child(3n) {-webkit-text-stroke-color:rgba(255,255,255,.22)}
+#gate .name3d .ln:nth-child(4) {color:rgba(229,9,20,.18);-webkit-text-stroke-color:transparent}
+#gate .name3d:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 55% 45% at 50% 45%,rgba(20,20,20,.92) 0%,rgba(20,20,20,.55) 55%,rgba(20,20,20,0) 100%),linear-gradient(180deg,var(--bg) 0%,rgba(20,20,20,0) 35%)}
+@keyframes slide3d{to{transform:translateX(-50%)}}
+@keyframes sway3d{to{transform:rotateX(58deg) rotateZ(6deg) translateY(-4%)}}
+#gate>*:not(.name3d){position:relative;z-index:1}
+#gate .top{position:absolute}#gate .stat{position:absolute}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}}
+.profiles{display:flex;gap:clamp(14px,2.2vw,30px);flex-wrap:wrap;justify-content:center;align-items:flex-start;max-width:1000px}
+.prof{width:clamp(110px,10vw,160px);text-align:center;color:#808080;transition:color .2s;animation:rise .7s both}
+.prof .av{aspect-ratio:1;border-radius:50%;padding:4px;background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5);transition:transform .25s,box-shadow .25s}
+.prof .av{position:relative}.prof .av img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:4px solid var(--bg)}
+.prof .av:after{content:"";position:absolute;inset:8px;border-radius:50%;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.45) 50%,transparent 65%);background-size:250% 100%;background-position:120% 0;transition:background-position .9s;pointer-events:none}
+.prof:hover .av:after{background-position:-60% 0}
+.prof .av{animation:breathe 4s ease-in-out infinite}.prof:nth-child(2) .av{animation-delay:.6s}.prof:nth-child(3) .av{animation-delay:1.2s}.prof:nth-child(4) .av{animation-delay:1.8s}
+@keyframes breathe{50%{box-shadow:0 0 28px rgba(214,41,118,.35)}}
+.prof span{display:block;margin-top:12px;font-size:clamp(14px,1.3vw,19px)}
+.prof small{display:block;font-size:12px;color:#666;margin-top:3px}
+.prof:hover,.prof:focus-visible{color:#fff;outline:none}.prof:hover .av,.prof:focus-visible .av{transform:scale(1.08);box-shadow:0 0 0 3px #fff}
+.prof .new{display:inline-block;background:var(--red);color:#fff;font-size:10px;font-weight:700;padding:2px 6px;border-radius:3px;margin-left:6px;vertical-align:middle;letter-spacing:.05em;font-style:normal}
+#gate .host{margin-top:44px;border:1px solid #808080;color:#808080;padding:9px 24px;letter-spacing:.12em;font-size:14px;text-transform:uppercase;animation:rise .8s .5s both}
+#gate .host:hover{color:#fff;border-color:#fff}
+#gate .stat{position:absolute;bottom:26px;left:0;right:0;text-align:center;color:#666;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+nav{position:fixed;top:0;left:0;right:0;z-index:60;height:68px;display:flex;align-items:center;gap:36px;padding:0 4vw;background:linear-gradient(180deg,rgba(0,0,0,.75),transparent);transition:background .4s}
+nav.solid{background:var(--bg)}
+nav .mark{font-size:34px;cursor:pointer}
+nav ul{list-style:none;display:flex;gap:20px;font-size:14px}
+nav ul li{color:#e5e5e5;cursor:pointer;transition:color .2s}nav ul li:hover{color:#b3b3b3}nav ul li.on{font-weight:700;color:#fff}
+nav .right{margin-left:auto;display:flex;align-items:center;gap:14px;font-size:14px}
+nav .me{display:flex;align-items:center;gap:8px;cursor:pointer;position:relative}
+nav .me img{width:32px;height:32px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #d62976}
+nav .menu{position:absolute;right:0;top:46px;background:rgba(0,0,0,.92);border:1px solid #333;padding:10px 0;min-width:220px;display:none}
+nav .me:hover .menu,nav .me:focus-within .menu{display:block}
+nav .menu button{display:flex;align-items:center;gap:10px;width:100%;padding:8px 16px;font-size:13px;text-align:left}
+nav .menu button:hover{text-decoration:underline}
+nav .menu img{width:28px;height:28px;border-radius:50%;object-fit:cover}
+@media(max-width:900px){nav ul{display:none}}
+.bill{position:relative;height:min(56.25vw,92vh);min-height:560px;overflow:hidden}
+.bill .media,.bill .media>video,.bill .media>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bill .media>img{animation:kb 22s ease-in-out infinite alternate}
+.bill .media video{opacity:0;transition:opacity 1.2s}
+.bill .media video.on{opacity:1}
+@keyframes kb{to{transform:scale(1.12) translate(-2%,-2%)}}
+.bill .media .blur{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(34px) brightness(.45)}
+.bill .phone{position:absolute;right:9vw;top:50%;transform:translateY(-46%) rotate(2deg);height:78%;aspect-ratio:9/16;border-radius:22px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.7);border:3px solid rgba(255,255,255,.12);z-index:1}
+.bill .phone video,.bill .phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bill:after{content:"";position:absolute;inset:0;background:linear-gradient(77deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.35) 45%,transparent 70%),linear-gradient(0deg,var(--bg) 0%,transparent 26%);pointer-events:none}
+.bill .info{position:absolute;z-index:2;left:4vw;bottom:clamp(130px,22%,230px);width:min(580px,88vw)}
+.bill .kick{display:flex;align-items:center;gap:8px;font-size:13px;letter-spacing:.3em;color:#ddd;font-weight:700}
+.bill .kick b{color:var(--red);font-family:'Bebas Neue';font-size:30px;letter-spacing:0;font-weight:400}
+.bill h2{font-family:'Bebas Neue';font-weight:400;font-size:clamp(54px,7.4vw,112px);line-height:.88;margin:10px 0 14px;text-shadow:0 4px 30px rgba(0,0,0,.5);transition:font-size .8s}
+.bill .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.bill .chips span{font-size:13px;font-weight:600;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);padding:5px 10px;border-radius:30px}
+.bill .chips .t10{background:var(--red)}
+.bill p{font-size:clamp(15px,1.35vw,20px);line-height:1.4;text-shadow:0 2px 6px rgba(0,0,0,.6);transition:opacity .8s,max-height .8s;max-height:120px;overflow:hidden}
+.bill.playing p{opacity:0;max-height:0}
+.bill.playing h2{font-size:clamp(44px,5.4vw,80px)}
+.bill .btns{display:flex;gap:12px;margin-top:22px}
+.b1,.b2{display:inline-flex;align-items:center;gap:10px;padding:10px 26px;border-radius:4px;font-weight:700;font-size:clamp(15px,1.3vw,19px);transition:.2s}
+.b1{background:#fff;color:#000}.b1:hover{background:rgba(255,255,255,.75)}
+.b2{background:rgba(109,109,110,.7)}.b2:hover{background:rgba(109,109,110,.45)}
+.b1 svg,.b2 svg{width:24px;height:24px}
+.bill .age{position:absolute;right:0;bottom:clamp(130px,22%,230px);z-index:2;background:rgba(51,51,51,.6);border-left:3px solid #dcdcdc;padding:8px 40px 8px 14px;font-size:15px}
+.bill .mute{margin-left:6px;align-self:center;flex:none;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.7);display:flex;align-items:center;justify-content:center;font-size:16px;background:rgba(0,0,0,.2)}
+@media(max-width:800px){.bill{height:86vh}.bill .age{display:none}.bill .phone{right:50%;top:14%;transform:translateX(50%);height:40%}}
+.rows{position:relative;z-index:3;margin-top:clamp(-130px,-9vw,-60px);padding-bottom:40px}
+.row{margin-bottom:clamp(26px,3vw,44px)}
+.row h3{font-size:clamp(16px,1.5vw,21px);font-weight:700;padding:0 4vw;margin-bottom:12px;color:#e5e5e5;display:flex;align-items:baseline;gap:12px}
+.row h3 small{font-size:13px;font-weight:600;color:#54b9c5}
+.track{display:flex;gap:8px;overflow-x:auto;padding:6px 4vw 22px;scroll-snap-type:x mandatory;scroll-padding-left:4vw;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.card{flex:0 0 auto;width:clamp(220px,19vw,300px);aspect-ratio:16/9;border-radius:4px;overflow:hidden;position:relative;scroll-snap-align:start;cursor:pointer;transition:transform .3s .1s,box-shadow .3s;background:#222}
+.card img{width:100%;height:100%;object-fit:cover}
+.card video.pv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s}
+.card video.pv.on{opacity:1}
+.card:hover{transform:scale(1.08);z-index:5;box-shadow:0 10px 30px rgba(0,0,0,.7)}
+.card .lab{position:absolute;inset:auto 0 0 0;padding:28px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-weight:700;font-size:15px;z-index:1}
+.card .lab small{display:block;font-weight:500;font-size:12px;color:#bbb;margin-top:2px}
+.card .nb{position:absolute;top:8px;left:8px;font-family:'Bebas Neue';color:var(--red);font-size:22px;line-height:1;z-index:1}
+.card .new{position:absolute;top:0;left:50%;transform:translateX(-50%);background:var(--red);font-size:11px;font-weight:700;padding:3px 8px;border-radius:0 0 3px 3px;letter-spacing:.04em;z-index:2}
+.card .pl{position:absolute;right:10px;bottom:10px;width:34px;height:34px;border-radius:50%;background:rgba(0,0,0,.5);border:1.5px solid #fff;display:flex;align-items:center;justify-content:center;opacity:0;transition:.2s;z-index:2}
+.card:hover .pl{opacity:1}
+.card .prog{position:absolute;left:10px;right:10px;bottom:6px;height:3px;background:rgba(255,255,255,.3);z-index:2}
+.card .prog i{display:block;height:100%;background:var(--red)}
+.card.tall{aspect-ratio:2/3;width:clamp(150px,13vw,210px)}
+.top10 .card{width:clamp(230px,20vw,320px);aspect-ratio:auto;height:clamp(150px,13vw,210px);background:none;overflow:visible;display:flex;align-items:flex-end}
+.top10 .card .big{font-family:'Bebas Neue';font-size:clamp(150px,13vw,230px);line-height:.72;color:var(--bg);-webkit-text-stroke:3px #595959;margin-right:-14px;flex:none;transition:-webkit-text-stroke-color .3s}
+.top10 .card:hover .big{-webkit-text-stroke-color:var(--red)}
+.top10 .card img{width:58%;height:100%;border-radius:4px;object-fit:cover;position:relative}
+.top10 .card:hover{transform:scale(1.05)}
+.fmt .card{aspect-ratio:auto;height:110px;display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue';font-size:30px;letter-spacing:.03em;text-align:center;padding:10px;background:linear-gradient(135deg,var(--c1),var(--c2));cursor:default}
+.logo-c{flex:0 0 auto;width:clamp(170px,14vw,220px);aspect-ratio:16/9;border-radius:4px;background:#fff;display:flex;align-items:center;justify-content:center;padding:18px;scroll-snap-align:start;transition:transform .3s}
+.logo-c:hover{transform:scale(1.08)}
+.logo-c img{max-width:100%;max-height:100%;object-fit:contain}
+.logo-c.full{padding:0;overflow:hidden}.logo-c.full img{width:100%;height:100%;object-fit:cover;max-height:none}
+.logo-c.word{background:#2a2a2a;color:#e5e5e5;font-weight:700;font-size:16px;text-align:center}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:0 4vw;margin-bottom:clamp(26px,3vw,44px)}
+.strip div{background:linear-gradient(135deg,#1f1f1f,#121212);border:1px solid #2a2a2a;border-radius:6px;padding:18px 20px}
+.strip b{display:block;font-family:'Bebas Neue';font-weight:400;font-size:clamp(36px,3.6vw,54px);line-height:1;color:#fff}
+.strip b em{color:var(--red);font-style:normal}
+.strip span{font-size:13px;color:#999}
+@media(max-width:700px){.strip{grid-template-columns:1fr 1fr}}
+#modal{position:fixed;inset:0;z-index:120;background:rgba(0,0,0,.7);display:none;overflow-y:auto;padding:30px 12px}
+#modal.on{display:block}
+.mbox{max-width:850px;margin:0 auto;background:var(--card);border-radius:8px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.8);animation:mup .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes mup{from{transform:translateY(40px) scale(.96);opacity:0}}
+.mmed{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden}
+.mmed video,.mmed iframe,.mmed>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.mmed video.contain{object-fit:contain}
+.mmed .bg{position:absolute;inset:-30px;background-size:cover;background-position:center;filter:blur(26px) brightness(.5)}
+.mmed:after{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(transparent,var(--card));pointer-events:none}
+.mmed.vid:after{display:none}
+.nextup{position:absolute;right:18px;bottom:70px;z-index:5;background:rgba(0,0,0,.85);border:1px solid #444;border-radius:6px;padding:12px;display:none;gap:12px;align-items:center;max-width:320px;cursor:pointer}
+.nextup.on{display:flex}
+.nextup img{width:96px;height:54px;object-fit:cover;border-radius:3px}
+.nextup small{display:block;font-size:12px;color:#aaa}.nextup b{font-size:14px}
+.nextup .ring{font-family:'Bebas Neue';font-size:26px;color:var(--red);min-width:26px;text-align:center}
+.mx{position:absolute;top:14px;right:14px;z-index:6;width:38px;height:38px;border-radius:50%;background:#181818;font-size:22px;display:flex;align-items:center;justify-content:center}
+.mbody{padding:20px clamp(20px,4vw,46px) 20px;display:grid;grid-template-columns:2fr 1fr;gap:30px}
+.mbody h2{font-family:'Bebas Neue';font-weight:400;font-size:clamp(36px,4vw,52px);line-height:.95;margin-bottom:12px}
+.meta{display:flex;align-items:center;gap:10px;font-size:15px;color:#bcbcbc;flex-wrap:wrap;margin-bottom:14px}
+.meta .match{color:#46d369;font-weight:700}
+.meta .hd{border:1px solid #888;border-radius:3px;font-size:11px;padding:0 5px}
+.mbody p{font-size:16px;line-height:1.55;color:#e5e5e5}
+.side{font-size:14px;color:#777;line-height:1.7}.side b{color:#ddd;font-weight:500}
+.mbody .b1{margin-top:20px}
+.more{padding:0 clamp(20px,4vw,46px) 40px}
+.more h4{font-size:22px;font-weight:700;margin:10px 0 14px}
+.more .g{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.more .it{background:#2f2f2f;border-radius:4px;overflow:hidden;cursor:pointer;transition:background .2s}
+.more .it:hover{background:#3a3a3a}
+.more .it img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.more .it div{padding:10px 12px 14px;font-size:14px;font-weight:600}.more .it small{display:block;color:#aaa;font-weight:500;font-size:12px;margin-top:2px}
+@media(max-width:700px){.mbody{grid-template-columns:1fr;gap:14px}.more .g{grid-template-columns:1fr 1fr}}
+footer{padding:40px 4vw 50px;color:#808080;font-size:13px;max-width:1100px}
+footer .soc{display:flex;gap:22px;margin-bottom:22px;font-size:15px;color:#ccc;flex-wrap:wrap}
+footer .soc a:hover{text-decoration:underline}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div id="intro"><div class="mark">DIVYATA</div></div>
+
+<div id="gate">
+  <div class="name3d" aria-hidden="true"><div class="plane"><div class="ln"><span>DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · </span></div><div class="ln"><span>DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · </span></div><div class="ln"><span>DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · </span></div><div class="ln"><span>DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · </span></div><div class="ln"><span>DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · </span></div><div class="ln"><span>DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · </span></div><div class="ln"><span>DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · DIVYATA BHOLA · NOT JUST ANY ANCHOR · </span></div></div></div>
+  <div class="top"><span class="mark">DIVYATA</span></div>
+  <h1>Who's watching?</h1>
+  <p class="s">Pick the kind of show you're planning.</p>
+  <div class="profiles" id="profiles"></div>
+  <button class="host" onclick="openHost()">Meet the host</button>
+  <div class="stat">1000+ shows · 7+ years · India &amp; London</div>
+</div>
+
+<nav id="nav">
+  <span class="mark" onclick="switchP()">DIVYATA</span>
+  <ul id="navl"></ul>
+  <div class="right">
+    <span id="pname"></span>
+    <div class="me" tabindex="0"><img id="pimg" src="" alt=""><span>▾</span>
+      <div class="menu" id="pmenu"></div>
+    </div>
+  </div>
+</nav>
+
+<main id="app" hidden>
+  <section class="bill" id="bill"></section>
+  <div class="rows" id="rows"></div>
+  <footer>
+    <div class="soc"><a href="https://www.youtube.com/@Notjustanyanchor" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/notjustanyanchor/" target="_blank" rel="noopener">Instagram</a><a href="#" onclick="openHost();return false">Meet the host</a><a href="#" onclick="switchP();return false">Switch genre</a></div>
+    © 2026 Divyata Bhola · Not Just Any Anchor · India · London
+  </footer>
+</main>
+
+<div id="modal" onclick="if(event.target===this)closeM()"><div class="mbox" id="mbox"></div></div>
+
+<script>
+const PLAY='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l15 8-15 8z"/></svg>';
+const INFO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7.5v.5"/></svg>';
+const E={
+ spree:{t:'SPREE 2026: Live on stage',y:'2026',g:'Conference',d:'3m 26s',th:'assets/spree-live.jpg',v:'assets/spree-live.mp4',desc:"Knorr-Bremse India's flagship SPREE, with a hall of about 400 people. Divyata held the stage between leadership addresses and segments and kept the room with the brand.",cast:'Knorr-Bremse India',tags:'Corporate · Conference · Live'},
+ spreebts:{t:'SPREE 2026: Backstage',y:'2026',g:'Behind the scenes',d:'Reel',th:'assets/spree-reel.jpg',v:'assets/spree-reel.mp4',vert:1,desc:'Run-throughs, cue sheets and the minutes before the lights go up at SPREE 2026.',cast:'Knorr-Bremse India',tags:'Backstage · Reel'},
+ beumer:{t:'Family Day: Ekatvam',y:'2026',g:'Family day',d:'Reel',th:'assets/beumer-reel.jpg',v:'assets/beumer-reel.mp4',vert:1,desc:"BEUMER India's Family Day, built around togetherness. Employees and their families shared the evening, and Divyata kept every age group engaged.",cast:'BEUMER Group India',tags:'Celebration · Family day · Live'},
+ bse:{t:'IPO Listing Ceremony',y:'BSE',g:'IPO listing',d:'Video',th:'assets/bse-thumb.jpg',yt:'E5l-7OtcT7w',desc:'The listing ceremony of Austere Systems Limited at the Bombay Stock Exchange: a formal finance stage with no room for a missed cue.',cast:'BSE · Austere Systems · GYR Capital',tags:'Corporate · Finance · Ceremony'},
+ gt:{t:'Celebrating Excellence',y:'Awards',g:'Award night',d:'Photo',th:'assets/gt.jpg',desc:"Grant Thornton's awards evening: the stage, the winners and the applause, all on cue.",cast:'Grant Thornton',tags:'Corporate · Award night'},
+ holi:{t:'Holi Milan',y:'Festive',g:'Festive meet',d:'Photo',th:'assets/holi.jpg',desc:"A Holi Milan celebration with Adani Cement and ACC: colour, music and a room that didn't want the night to end.",cast:'Adani · ACC',tags:'Celebration · Festive'},
+ gala:{t:'Gala Night',y:'Gala',g:'Gala',d:'Photo',th:'assets/gala.jpg',desc:'Black-tie, a chandelier and a stage shared with performers. A gala night hosted end to end.',cast:'',tags:'Celebration · Gala'},
+ ballroom:{t:'The Ballroom',y:'Live',g:'Crowd work',d:'Photo',th:'assets/ballroom.jpg',desc:'A full ballroom, with every table on its feet. Hosting is as much about the room as the stage.',cast:'',tags:'Celebration · Crowd'},
+ jims:{t:'Alumni Meet',y:'JIMS',g:'Alumni meet',d:'Photo',th:'assets/jims.jpg',desc:'Hosting the JIMS alumni meet.',cast:'JIMS',tags:'Corporate · Alumni'},
+ crowd:{t:'Crowd Work',y:'JIMS',g:'Audience',d:'Photo',th:'assets/crowd.jpg',desc:'Off the stage and into the audience. The best moments happen when the crowd joins the show.',cast:'JIMS',tags:'Live · Crowd'},
+ elan:{t:'Elan Group',y:'Launch',g:'Brand event',d:'Photo',th:'assets/elan.jpg',desc:'Hosting for Elan Group, one of the brands that trusted the mic.',cast:'Elan Group',tags:'Corporate · Real estate'},
+ interview:{t:'On the Floor',y:'Media',g:'Interviews',d:'Photo',th:'assets/interview.jpg',desc:'Bytes and floor interviews: quick questions and real answers, ready for the camera.',cast:'',tags:'Media · Interviews'},
+ stadium:{t:'Open Air',y:'Live',g:'Open-air show',d:'Photo',th:'assets/stadium.jpg',desc:'An open-air stage with a crowd as far as the lights reach.',cast:'',tags:'Live · Open air'},
+ duet:{t:'Mic in Hand',y:'Live',g:'Live segment',d:'Photo',th:'assets/duet.jpg',desc:'A live segment on stage, mic in hand and the audience in on it.',cast:'',tags:'Live · Stage'},
+ concert:{t:'Live Concert',y:'Instagram',g:'Concert',d:'Reel',th:'assets/concert.jpg',ig:'DWrOIY2kzLR',desc:'Hosting a live music night. "Love is in the air" and the crowd is ready.',cast:'',tags:'Live · Concert'},
+ bali:{t:'Bali: Not the Usual Stage',y:'Instagram',g:'Destination',d:'Reel',th:'assets/bali.jpg',ig:'DY4ljKizF9i',desc:'A destination show in Bali, with an open sky as the stage.',cast:'',tags:'Live · Destination · International'}
+};
+function icon(bg,path){return 'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="${bg}"/><g transform="translate(26 26) scale(2)" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${path}</g></svg>`)}
+function fancy(c1,c2,path){return 'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><radialGradient id="g" cx="30%" cy="25%" r="85%"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></radialGradient><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="f"><feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#000" flood-opacity=".35"/></filter></defs><rect width="100" height="100" fill="url(#g)"/><ellipse cx="50" cy="8" rx="62" ry="40" fill="url(#s)"/><g filter="url(#f)" transform="translate(22 22) scale(2.33)" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${path}</g></svg>`)}
+const P=[
+ {id:'corp',name:'Corporate',sub:'Conferences · Launches',av:fancy('#5b8cff','#0b1f6b','<rect x="9" y="1.5" width="6" height="9" rx="3"/><path d="M6.5 8a5.5 5.5 0 0 0 11 0"/><path d="M12 13.5v2"/><path d="M5 16h14l-1.5 6.5h-11z"/><path d="M8.5 19h7"/>'),hero:'spree',hv:'assets/hero.mp4',
+  tag:'A boardroom on stage. Conferences, launches, conclaves, annual meets, IPO listings and award ceremonies.',
+  rows:[['Top 10 corporate shows','top',['spree','bse','gt','jims','elan']],['Live on stage',null,['spree','spreebts','bse']],['Formats','fmt',['Conferences','Launches','Conclaves','Annual meets','IPO listings','Award ceremonies']]]},
+ {id:'cele',name:'Celebrations',sub:'R&R · Galas · Family days',av:fancy('#ff7eb3','#6b0f3a','<path d="M5.8 11.3 2 22l10.7-3.8"/><path d="M4 3h.01M22 8h.01M15 2h.01M22 20h.01"/><path d="m22 2-2.2.7a2.9 2.9 0 0 0-1.9 3.3c.1.6-.4 1-1 1h-.4c-.9 0-1.7.6-1.9 1.5L14 10"/><path d="m22 13-.8-.3a2 2 0 0 0-2.6 1.3l-.2.5"/><path d="M11 2l.3.8a2 2 0 0 1-1.3 2.6l-.5.2"/><path d="M10 14 7.5 9.5 14.5 16.5Z"/>'),hero:'beumer',bg:'assets/gala.jpg',
+  tag:'Nights people remember. R&R, gala nights, family days, team building and festive meets.',
+  rows:[['Trending celebrations','top',['beumer','holi','gala','ballroom','gt']],['Reels','tall',['beumer','spreebts','concert']],['Formats','fmt',['R&R','Gala nights','Family days','Team building','Festive meets','Award nights']]]},
+ {id:'media',name:'Media',sub:'Shows · Press · Bytes',av:fancy('#ffc24d','#7a3d00','<rect x="2" y="7" width="14" height="11" rx="2.2"/><path d="m16 11 5.5-3v9L16 14"/><circle cx="9" cy="12.5" r="2.8"/><path d="M5 4.5h4"/><circle cx="13" cy="4.5" r=".6"/>'),hero:'bse',
+  tag:'On the record. Media shows, press conferences, interviews and bytes, on cue for the camera.',
+  rows:[['Media picks','top',['bse','interview','spree','crowd']],['On camera',null,['bse','spreebts','interview']],['Formats','fmt',['Media shows','Press conferences','Interviews','Bytes']]]},
+ {id:'live',name:'Live & Destination',sub:'Concerts · International',av:fancy('#3fe0b2','#05463a','<circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19"/><path d="M12 2.5a14.5 14.5 0 0 1 0 19 14.5 14.5 0 0 1 0-19z"/><path d="M17.5 4.5l1-2.5 1 2.5 2.5 1-2.5 1-1 2.5-1-2.5-2.5-1z" fill="#fff" stroke="none"/>'),hero:'stadium',
+  tag:'From open-air crowds to a Bali sunset: live shows across India and abroad.',
+  rows:[['Top live shows','top',['stadium','concert','bali','duet','ballroom']],['Reels','tall',['concert','bali','beumer','spreebts']],['Formats','fmt',['Concerts','Destination shows','Open-air','Carnivals','International']]]}
+];
+const LOGOS=[['knorr','Knorr-Bremse'],['beumer','BEUMER Group'],['salesforce','Salesforce'],['amd.svg','AMD'],['micron','Micron'],['canon','Canon'],['vedanta','Vedanta'],['bse','BSE'],['flipkart','Flipkart'],['axis','Axis Bank'],['adani-acc-ambuja','Adani · ACC · Ambuja'],['maruti','Maruti Suzuki'],['carrier','Carrier'],['bata','Bata',1],['borosil','Borosil',1],['sirca','Sirca'],['sharechat','ShareChat'],['moj','Moj'],['vault','Vault by Virat Kohli'],['wildstone','Wild Stone'],['elan','Elan Group'],['souledout','Souled Out',1],['@Ramboll'],['@Policybazaar'],['@Grant Thornton'],['@Vinod Cookware'],['@Poldstack'],['@Hash Studios'],['@JIMS']];
+const COL=[['#b20710','#3a0003'],['#1f3b73','#0a1430'],['#5b2a86','#1d0b30'],['#0d6e5a','#042b23'],['#8a5a00','#2e1d00'],['#7a1449','#2a0518']];
+const VIDS=Object.keys(E).filter(k=>E[k].v);
+let cur=null;
+function getProg(){try{return JSON.parse(localStorage.getItem('db-prog')||'{}')}catch(e){return{}}}
+function setProg(id,p){try{const o=getProg();o[id]=p;localStorage.setItem('db-prog',JSON.stringify(o))}catch(e){}}
+document.getElementById('profiles').innerHTML=P.map((p,i)=>`<button class="prof" style="animation-delay:${.15+i*.07}s" onclick="pick(${i})"><div class="av"><img src="${p.av}" alt=""></div><span>${p.name}${p.nw?'<i class="new">NEW</i>':''}</span><small>${p.sub}</small></button>`).join('');
+function pick(i){cur=P[i];const intro=document.getElementById('intro');intro.classList.add('on');
+ document.getElementById('gate').classList.add('hide');render();
+ setTimeout(()=>{intro.classList.remove('on');document.getElementById('app').hidden=false;scrollTo(0,0);startBill()},1800);}
+function switchP(){document.getElementById('gate').classList.remove('hide');pauseAll()}
+function pauseAll(){document.querySelectorAll('video').forEach(v=>v.pause())}
+let billT;
+function startBill(){clearTimeout(billT);const bv=document.getElementById('bv');if(!bv)return;
+ billT=setTimeout(()=>{bv.play().then(()=>{bv.classList.add('on');document.getElementById('bill').classList.add('playing')}).catch(()=>{})},1400)}
+function render(){const p=cur,h=E[p.hero];
+ document.getElementById('pname').textContent=p.name;document.getElementById('pimg').src=p.av;
+ document.getElementById('navl').innerHTML=P.map((q,i)=>`<li class="${q===p?'on':''}" onclick="go(${i})">${q.name}</li>`).join('')+`<li onclick="openHost()">The host</li>`;
+ document.getElementById('pmenu').innerHTML=P.filter(q=>q!==p).map(q=>`<button onclick="go(${P.indexOf(q)})"><img src="${q.av}" alt="">${q.name}</button>`).join('')+`<button onclick="switchP()">Switch genre</button>`;
+ let media;
+ if(h.vert&&h.v&&!p.bg)media=`<div class="blur" style="background-image:url(${h.th})"></div><div class="phone"><img src="${h.th}" alt=""><video id="bv" muted loop playsinline preload="metadata"><source src="${h.v}" type="video/mp4"></video></div>`;
+ else if(p.bg)media=`<img src="${p.bg}" alt="">`;
+ else if(h.v)media=`<img src="${h.th}" alt=""><video id="bv" muted loop playsinline preload="metadata"><source src="${p.hv||h.v}" type="video/mp4"></video>`;
+ else media=`<img src="${h.th}" alt="">`;
+ const bill=document.getElementById('bill');bill.className='bill';
+ bill.innerHTML=`<div class="media">${media}</div>
+ <div class="info"><div class="kick"><b>D</b> ${p.name.toUpperCase()} · SERIES</div><h2>${h.t}</h2>
+ <div class="chips"><span class="t10">TOP 10</span><span>#1 in ${p.name} today</span>${h.nw?'<span>New episode</span>':''}</div>
+ <p>${p.tag}</p>
+ <div class="btns"><button class="b1" onclick="openM('${p.hero}',1)">${PLAY} Play</button><button class="b2" onclick="openM('${p.hero}')">${INFO} More info</button>${media.includes('id="bv"')?'<button class="mute" id="mu" aria-label="Unmute">🔇</button>':''}</div></div>
+ ${media.includes('class="phone"')?'':'<div class="age">1000+ shows</div>'}`;
+ const mu=document.getElementById('mu');if(mu)mu.onclick=()=>{const v=document.getElementById('bv');if(!v)return;v.muted=!v.muted;if(!v.muted){v.play();v.classList.add('on');bill.classList.add('playing')}mu.textContent=v.muted?'🔇':'🔊'};
+ let html='';
+ const pr=getProg();const cw=Object.keys(pr).filter(k=>E[k]&&pr[k]>.03&&pr[k]<.97);
+ if(cw.length)html+=`<div class="row"><h3>Continue watching</h3><div class="track">${cw.map(id=>card(id,false,pr[id])).join('')}</div></div>`;
+ p.rows.forEach(([title,kind,items],ri)=>{
+  if(kind==='fmt'){html+=`<div class="row fmt"><h3>${title}</h3><div class="track">${items.map((f,k)=>`<div class="card" style="--c1:${COL[k%6][0]};--c2:${COL[k%6][1]}">${f}</div>`).join('')}</div></div>`;return}
+  if(kind==='top'){html+=`<div class="row top10"><h3>${title}</h3><div class="track">${items.map((id,k)=>`<div class="card" onclick="openM('${id}')"><span class="big">${k+1}</span><img src="${E[id].th}" alt="${E[id].t}"></div>`).join('')}</div></div>`;
+   if(!html.includes('class="strip"'))html+=`<div class="strip"><div><b>1000<em>+</em></b><span>Shows completed</span></div><div><b>7<em>+</em></b><span>Years on stage</span></div><div><b>IN <em>·</em> UK</b><span>India &amp; London</span></div><div><b>30<em>+</em></b><span>Brands that trusted the mic</span></div></div>`;return}
+  html+=row(title,items,kind==='tall');});
+ const used=new Set(p.rows.flatMap(r=>r[2]));const others=Object.keys(E).filter(k=>!used.has(k));
+ html+=row('Because you picked '+p.name,others.slice(0,8));
+ html+=`<div class="row"><h3>Brought to you by</h3><div class="track">${LOGOS.map(x=>x[0][0]==='@'?`<div class="logo-c word">${x[0].slice(1)}</div>`:`<div class="logo-c${x[2]?' full':''}"><img src="assets/logos/${x[0].includes('.')?x[0]:x[0]+'.webp'}" alt="${x[1]}" loading="lazy"></div>`).join('')}</div></div>`;
+ html+=`<div class="row"><h3>Behind the mic</h3><div class="track"><div class="card" onclick="openHost()" style="width:clamp(260px,24vw,380px)"><img src="assets/gt.jpg" alt="Divyata Bhola on stage" style="object-position:center 22%"><div class="lab">Meet the host<small>An analyst by mind. A speaker by speech.</small></div></div></div></div>`;
+ document.getElementById('rows').innerHTML=html;bindPreviews();}
+function row(title,ids,tall,sub){return `<div class="row"><h3>${title}${sub?`<small>${sub}</small>`:''}</h3><div class="track">${ids.map(id=>card(id,tall)).join('')}</div></div>`}
+function card(id,tall,prog){const e=E[id],isV=e.v||e.yt||e.ig;return `<div class="card${tall?' tall':''}" data-id="${id}" onclick="openM('${id}')"><img src="${e.th}" alt="${e.t}" loading="lazy">${e.nw?'<span class="new">NEW</span>':''}<span class="nb">D</span><div class="lab">${e.t}<small>${e.g}</small></div>${isV?'<span class="pl">▶</span>':''}${prog?`<div class="prog"><i style="width:${Math.round(prog*100)}%"></i></div>`:''}</div>`}
+function bindPreviews(){if(matchMedia('(hover:none)').matches)return;
+ document.querySelectorAll('.card[data-id]').forEach(c=>{const e=E[c.dataset.id];if(!e.v)return;let t,v;
+  c.addEventListener('mouseenter',()=>{t=setTimeout(()=>{v=document.createElement('video');v.className='pv';v.muted=true;v.loop=true;v.playsInline=true;v.src=e.v;c.insertBefore(v,c.querySelector('.lab'));v.play().then(()=>v.classList.add('on')).catch(()=>{})},650)});
+  c.addEventListener('mouseleave',()=>{clearTimeout(t);if(v){v.pause();v.remove();v=null}});});}
+function go(i){cur=P[i];render();scrollTo({top:0,behavior:'smooth'});startBill()}
+let nextT;
+function openM(id,auto){const e=E[id];pauseAll();clearInterval(nextT);let m;
+ if(e.v)m=`<div class="mmed vid"><div class="bg" style="background-image:url(${e.th})"></div><video id="mv" controls playsinline ${auto?'autoplay':''} poster="${e.th}" class="contain"><source src="${e.v}" type="video/mp4"></video><div class="nextup" id="nx"></div></div>`;
+ else if(e.yt)m=`<div class="mmed vid"><iframe src="https://www.youtube.com/embed/${e.yt}?rel=0${auto?'&autoplay=1':''}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen title="${e.t}"></iframe></div>`;
+ else if(e.ig)m=`<div class="mmed vid"><div class="bg" style="background-image:url(${e.th})"></div><iframe src="https://www.instagram.com/reel/${e.ig}/embed" style="left:50%;width:min(380px,100%);transform:translateX(-50%);background:#fff" scrolling="no" title="${e.t}"></iframe></div>`;
+ else m=`<div class="mmed"><div class="bg" style="background-image:url(${e.th})"></div><img src="${e.th}" alt="${e.t}" style="object-fit:contain"></div>`;
+ const watch=e.yt?`<a class="b1" href="https://youtu.be/${e.yt}" target="_blank" rel="noopener">${PLAY} Watch on YouTube</a>`:e.ig?`<a class="b1" href="https://www.instagram.com/reel/${e.ig}/" target="_blank" rel="noopener">${PLAY} Open on Instagram</a>`:'';
+ const more=Object.keys(E).filter(k=>k!==id&&(E[k].v||E[k].yt||E[k].ig)).slice(0,6);
+ document.getElementById('mbox').innerHTML=`<div style="position:relative">${m}<button class="mx" onclick="closeM()" aria-label="Close">×</button></div>
+ <div class="mbody"><div><h2>${e.t}</h2><div class="meta"><span class="match">98% match</span><span>${e.y}</span><span class="hd">HD</span><span>${e.d}</span>${e.nw?'<span style="color:var(--red);font-weight:700">NEW</span>':''}</div><p>${e.desc}</p>${watch}</div>
+ <div class="side">${e.cast?`<div><b>With:</b> ${e.cast}</div>`:''}<div><b>Genres:</b> ${e.tags}</div><div><b>Host:</b> Divyata Bhola</div></div></div>
+ <div class="more"><h4>More like this</h4><div class="g">${more.map(k=>`<div class="it" onclick="openM('${k}',1)"><img src="${E[k].th}" alt=""><div>${E[k].t}<small>${E[k].g}</small></div></div>`).join('')}</div></div>`;
+ const md=document.getElementById('modal');md.classList.add('on');document.body.style.overflow='hidden';md.scrollTop=0;
+ const mv=document.getElementById('mv');
+ if(mv){mv.addEventListener('timeupdate',()=>{if(mv.duration)setProg(id,mv.currentTime/mv.duration)});
+  mv.addEventListener('ended',()=>{setProg(id,1);const nid=VIDS[(VIDS.indexOf(id)+1)%VIDS.length],n=E[nid],nx=document.getElementById('nx');let s=5;
+   nx.innerHTML=`<span class="ring" id="cd">5</span><img src="${n.th}" alt=""><div><small>Next episode</small><b>${n.t}</b></div>`;nx.classList.add('on');nx.onclick=()=>openM(nid,1);
+   nextT=setInterval(()=>{s--;const cd=document.getElementById('cd');if(cd)cd.textContent=s;if(s<=0){clearInterval(nextT);openM(nid,1)}},1000)});}}
+function openHost(){pauseAll();clearInterval(nextT);document.getElementById('mbox').innerHTML=`<div style="position:relative"><div class="mmed" style="background:linear-gradient(120deg,#3a0610,#0b0b0b 60%)"><img src="assets/gt.jpg" alt="Divyata Bhola on stage" style="left:auto;right:0;width:62%;object-position:center 20%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%);mask-image:linear-gradient(90deg,transparent,#000 35%)"><div style="position:absolute;left:6%;top:50%;transform:translateY(-50%);z-index:2;width:50%"><div class="mark" style="font-size:clamp(40px,6vw,76px)">NOT JUST<br>ANY ANCHOR</div></div></div><button class="mx" onclick="closeM()" aria-label="Close">×</button></div>
+ <div class="mbody"><div><h2>Meet the host</h2><div class="meta"><span class="match">1000+ shows</span><span>7+ years</span><span class="hd">IN · UK</span></div>
+ <p><b>An analyst by mind. A speaker by speech.</b><br><br>Divyata Bhola is a UK-returned corporate emcee and host based in New Delhi. For 7+ years she has hosted stages across India and London: conferences, launches, conclaves, award nights, family days and media shows.<br><br>Her Master's in Business Analytics is from the UK, so she preps a brief the way an analyst would. She learns the brand, the numbers and the audience, then runs the room like a performer.</p></div>
+ <div class="side"><div><b>Based in:</b> New Delhi</div><div><b>Stages:</b> India · London · International</div><div><b>Watch:</b> <a href="https://www.youtube.com/@Notjustanyanchor" target="_blank" rel="noopener" style="color:#ddd;text-decoration:underline">YouTube</a> · <a href="https://www.instagram.com/notjustanyanchor/" target="_blank" rel="noopener" style="color:#ddd;text-decoration:underline">Instagram</a></div></div></div>`;
+ document.getElementById('modal').classList.add('on');document.body.style.overflow='hidden'}
+function closeM(){clearInterval(nextT);document.getElementById('modal').classList.remove('on');document.getElementById('mbox').innerHTML='';document.body.style.overflow='';
+ if(cur){const y=scrollY;render();scrollTo(0,y);const bv=document.getElementById('bv');if(bv&&y<innerHeight*.7)bv.play().then(()=>{bv.classList.add('on');document.getElementById('bill').classList.add('playing')}).catch(()=>{})}}
+addEventListener('keydown',e=>{if(e.key==='Escape')closeM()});
+addEventListener('scroll',()=>{document.getElementById('nav').classList.toggle('solid',scrollY>40);const bv=document.getElementById('bv');if(bv&&bv.classList.contains('on')){if(scrollY>innerHeight*.7)bv.pause();else if(!document.getElementById('modal').classList.contains('on'))bv.play().catch(()=>{})}},{passive:true});
+</script>
+</body>
+</html>
